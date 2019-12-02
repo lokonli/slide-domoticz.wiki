@@ -5,6 +5,12 @@ Welcome to the slide-domoticz wiki!
 
 ## Release Notes
 
+### Latest changes (2-12-2019)
+Small update to improve support of multiple slides.
+If you remove a slide device in Domoticz it will be recreated automatically.
+
+As far as I know all bugs are solved now. I'm waiting for some more test results, then I'll publish the plugin.
+
 ### 0.0.1 (1-12-2019)
 This is an alpha release.
 
