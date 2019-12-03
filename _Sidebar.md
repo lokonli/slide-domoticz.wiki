@@ -1,3 +1,4 @@
 [Intro](https://github.com/lokonli/slide-domoticz/wiki)<br>
 [Installation](installation)<br>
-[Developers](Developers)
+[Developers](Developers)<br>
+[Release Notes](Release-Notes)
