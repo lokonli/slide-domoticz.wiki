@@ -1,5 +1,3 @@
-# Installation
-
 Create a folder name slide-domoticz in the domoticz/plugins folder:
 
     cd <Domoticz>/plugins
