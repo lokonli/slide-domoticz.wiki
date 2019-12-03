@@ -20,4 +20,5 @@ In the configuration page fill in your email address and password as used for re
 Slide devices will be created automatically.
 
 ## Note
-Don't forget to set 'Allow new hardware' in Domoticz, otherwise the new devices cannot be created.
+* Don't forget to set 'Allow new hardware' in Domoticz, otherwise the new devices cannot be created.
+* The plugin uses the Slide Open API, so your Domoticz server must be able to contact https://api.goslide.io
