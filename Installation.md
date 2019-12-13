@@ -1,3 +1,7 @@
+## Precondition
+
+The python framework for Domoticz must have been installed. See the [instructions.](https://www.domoticz.com/wiki/Using_Python_plugins)
+
 ## Installation Linux (Ubuntu, Raspberry)
 Create a folder name slide-domoticz in the domoticz/plugins folder:
 
@@ -31,4 +35,4 @@ todo
 ## Note
 * Don't forget to set 'Allow new hardware' in Domoticz, otherwise the new devices cannot be created.
 * The plugin uses the Slide Open API, so your Domoticz server must be able to contact https://api.goslide.io
-* The plugin only has been tested on an Ubuntu system. Installation instructions on Windows or Synology will be slightly different. You can help others by editing this Wiki.
+* The plugin only has been tested on Ubuntu and Raspberry. Installation instructions on Windows or Synology will be slightly different. You can help others by editing this Wiki.
