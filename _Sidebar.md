@@ -2,3 +2,4 @@
 [Installation](installation)<br>
 [Developers](Developers)<br>
 [Release Notes](Release-Notes)
+[Feature Request List](Feature-request-list)
