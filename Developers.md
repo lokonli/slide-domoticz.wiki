@@ -5,6 +5,8 @@ Information I use during development of the plugin.
 https://github.com/ualex73/goslide-api/blob/master/goslideapi/goslideapi.py
 https://documenter.getpostman.com/view/6223391/S1Lu2pSf?version=latest
 https://www.domoticz.com/wiki/Developing_a_Python_plugin
+[Homebridge plugin](https://github.com/renssies/homebridge-slide-remote)
+[Pimatic plugin](https://github.com/FrostedKiwi/pimatic-slide)
 
 ## Known issues
 
