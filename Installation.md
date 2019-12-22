@@ -2,6 +2,10 @@
 
 The python framework for Domoticz must have been installed. See the [instructions.](https://www.domoticz.com/wiki/Using_Python_plugins)
 
+On some systems the development library is not installed by default. In that case can install with:
+
+    sudo apt install libpython3-dev
+
 ## Installation Linux (Ubuntu, Raspberry)
 Create a folder name slide-domoticz in the domoticz/plugins folder:
 
