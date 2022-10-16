@@ -1,4 +1,4 @@
-### Version 1.0.1
+### Version 1.0.1 (16-10-2022)
 
 * Fixed compatibility with new Domoticz version (>14760, October 2022)
 * For newer Domoticz versions (>14760, October 2022) blinds will be created with 'stop' button included.
