@@ -1,3 +1,8 @@
+### Version 1.0.1
+
+* Fixed compatibility with new Domoticz version (>14760, October 2022)
+* For newer Domoticz versions (>14760, October 2022) blinds will be created with 'stop' button included.
+
 ### 0.1.6 (15-12-2019)
 
 I've modified the open/close boundaries a bit, because I noticed the position of the curtains not always go to 0% or 100% when opening/closing.
